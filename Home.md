@@ -1,6 +1,6 @@
 Para rodar o projeto 
 execute o comando git clone e em seguida crie o arquivo .env na raiz do projeto 
-> 
+> .
 APP_NAME=Laravel
 APP_ENV=local
 APP_KEY=base64:C5M+4o/o9UJXffqv0tbYmEcVGwOXKCtmHKyAU3Bv6uM=
